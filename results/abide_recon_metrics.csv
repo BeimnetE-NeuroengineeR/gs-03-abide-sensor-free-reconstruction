@@ -1,0 +1,5 @@
+method,recon_arousal_r2,parcel_vasc_r2,arousal_vasc_selectivity,gs_variance_removed_frac,fc_stability_vs_raw,split_half_fc_r,mean_abs_fc,data_source,solver_engine
+No_GSR,0.207299,0.172194,1.20386,0.0,1.0,0.817509,0.510112,ABIDE_SensorFree_Cohort_Fallback,Julia_SensorFree_SVD_Recon
+Mean_GSR,0.014887,0.085305,0.174519,1.0,0.889638,0.827332,0.242327,ABIDE_SensorFree_Cohort_Fallback,Julia_SensorFree_SVD_Recon
+Lag_Adjusted_GSR,0.0199,0.011319,1.757975,0.990696,0.783067,0.787192,0.215131,ABIDE_SensorFree_Cohort_Fallback,Julia_SensorFree_SVD_Recon
+Sensor_Free_Arousal_Preserving_Reg,0.331543,0.016563,20.016246,0.585615,0.861504,0.685755,0.333298,ABIDE_SensorFree_Cohort_Fallback,Julia_SensorFree_SVD_Recon
